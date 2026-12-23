@@ -1,0 +1,49 @@
+{
+  "name": "kinetic-skill",
+  "version": "1.0.0",
+  "description": "Turn one short line of Chinese or English into a looping kinetic-typography MP4, GIF, and poster.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alicmer/kinetic-skill.git"
+  },
+  "homepage": "https://github.com/Alicmer/kinetic-skill",
+  "bugs": {
+    "url": "https://github.com/Alicmer/kinetic-skill/issues"
+  },
+  "bin": {
+    "kinetic-skill": "./bin/kinetic-skill.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "fonts",
+    "examples",
+    "references",
+    "docs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "render": "node ./bin/kinetic-skill.js render",
+    "demo": "node ./scripts/demo.mjs",
+    "gallery": "node ./scripts/gallery.mjs",
+    "check": "node ./scripts/check.mjs",
+    "test": "node --test test/*.test.js && node ./scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kinetic-typography",
+    "animation",
+    "gif",
+    "agent-skill",
+    "ffmpeg"
+  ],
+  "dependencies": {
+    "puppeteer-core": "^24.15.0"
+  }
+}
